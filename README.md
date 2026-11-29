@@ -104,7 +104,7 @@ gradlew.bat assembleDebug --console=plain --no-daemon
 
 ## Тесты
 
-`gradlew.bat :app:testDebugUnitTest` — 66 тестов (Vpn/Anti-bounce/quarantine, RemoteConfig, стратегии).
+Перед публикацией пройдены все тесты. Рекомендовано после обновления очищать данные приложения, что бы не было конфликтов кода от старых версий.
 
 ## Статус
 
