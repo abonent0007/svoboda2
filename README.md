@@ -1,10 +1,10 @@
-# Свобода 3.1 PLATINUM
+# Свобода 3.2 PLATINUM
 
 Android-клиент для доступа в интернет без root и без «отваливания» российских сервисов.
 Три независимых транспорта — **AmneziaWG**, **Cloudflare WARP**, **DPI-обход** — плюс
 **AUTO**: автоматический выбор работающего канала с проверкой, что интернет реально идёт.
 
-`svoboda3.runet.abonent0007` · minSdk 26 · targetSdk 35 · arm64-v8a + armeabi-v7a · версия 3.1
+`svoboda3.runet.abonent0007` · minSdk 26 · targetSdk 35 · arm64-v8a + armeabi-v7a · версия 3.2
 
 ---
 
@@ -14,7 +14,7 @@ Android-клиент для доступа в интернет без root и б
 конкретные ресурсы, и обычный VPN при этом или не помогает, или рубит всё подряд —
 включая банки, госуслуги и локальные сервисы, которым зарубежный IP не нужен.
 
-«Свобода 3.1 PLATINUM» решает две задачи сразу:
+«Свобода 3.2 PLATINUM» решает две задачи сразу:
 
 1. **Доступ** — интернет работает там, где сейчас не работает (YouTube, Telegram, Gemini, ChatGPT и т.п.).
 2. **Сохранение доступа к своим** — банки, госуслуги, маркетплейсы, локальные сервисы идут **напрямую**, без VPN.
@@ -113,11 +113,11 @@ per-app split-tunnel.
 
 | Главный экран | Меню |
 |---|---|
-| <img src="docs/shots/v31_main.png" width="270" alt="Главный экран" /> | <img src="docs/shots/v31_drawer.png" width="270" alt="Меню" /> |
+| <img src="docs/shots/v32_main.png" width="270" alt="Главный экран" /> | <img src="docs/shots/v32_drawer.png" width="270" alt="Меню" /> |
 
 | Приложения (VPN/напрямую) | Статистика и ночной режим |
 |---|---|
-| <img src="docs/shots/v31_apps.png" width="270" alt="Приложения" /> | <img src="docs/shots/v31_stats.png" width="270" alt="Статистика" /> |
+| <img src="docs/shots/v32_apps.png" width="270" alt="Приложения" /> | <img src="docs/shots/v32_stats.png" width="270" alt="Статистика" /> |
 
 Разработчик и поддержка проекта — в приложении: «ПРОЧЕЕ» → «О приложении».
 
@@ -160,6 +160,6 @@ TunnelOperationCoordinator.
 
 ## Статус
 
-Текущая версия — **3.1 PLATINUM** (versionCode 271). Релизы публикуются на GitHub
+Текущая версия — **3.2 PLATINUM** (versionCode 272). Релизы публикуются на GitHub
 (только universal APK `app-universal-release.apk`; подпись — личный сертификат Abonent0007).
 Обновление проверяется приложением через GitHub Releases (`Updater`).
